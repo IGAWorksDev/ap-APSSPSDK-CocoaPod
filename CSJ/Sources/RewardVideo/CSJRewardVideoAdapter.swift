@@ -3,9 +3,13 @@ import APSSPSDK
 import BUAdSDK
 
 public final class CSJRewardVideoAdapter: APSSPRewardVideoAdapterProtocol {
-    public var delegate: APSSPRewardVideoAdapterDelegate?
-    public var rootViewController: UIViewController?
+    public weak var delegate: APSSPRewardVideoAdapterDelegate?
+    public weak var rootViewController: UIViewController?
     private var mediationAd: CSJMediationRewardVideoAd?
+
+    deinit {
+        APLogger.debug("CSJRewardVideoAdapter deinit")
+    }
 
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String: Any?]) {
         let placementId = placementDic[APSSPPlacementKey.csjCodeId.rawValue] ?? ""

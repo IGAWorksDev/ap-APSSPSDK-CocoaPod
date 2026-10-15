@@ -3,9 +3,13 @@ import APSSPSDK
 import FluctSDK
 
 public final class FluctRewardVideoAdapter: APSSPRewardVideoAdapterProtocol {
-    public var delegate: APSSPRewardVideoAdapterDelegate?
-    public var rootViewController: UIViewController?
+    public weak var delegate: APSSPRewardVideoAdapterDelegate?
+    public weak var rootViewController: UIViewController?
     private var mediationAd: FluctMediationRewardVideoAd?
+
+    deinit {
+        APLogger.debug("FluctRewardVideoAdapter deinit")
+    }
 
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String: Any?]) {
         let groupId = placementDic[APSSPPlacementKey.fluctGroupId.rawValue] ?? ""

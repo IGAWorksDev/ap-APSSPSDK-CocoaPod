@@ -14,7 +14,7 @@ final public class AdFitNativeAdapter: APSSPNativeAdapterProtocol {
     
     weak public var delegate: APSSPNativeViewAdapterDelegate?
 
-    public var rootViewController: UIViewController?
+    public weak var rootViewController: UIViewController?
     
     public var render: AnyObject?
     

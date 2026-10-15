@@ -12,13 +12,17 @@ import APSSPSDK
 
 final public class AdFitInterstitialAdapter: APSSPInterstitialAdapterProtocol {
 
-    public var rootViewController: UIViewController?
+    public weak var rootViewController: UIViewController?
     
-    public var delegate: APSSPInterstitialAdapterDelegate?
+    public weak var delegate: APSSPInterstitialAdapterDelegate?
     
     private var adfitMediationInterstitialAd: AdFitMeidationInterstitialAd?
 
     
+    deinit {
+        APLogger.debug("AdFitInterstitialAdapter deinit")
+    }
+
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String : Any?]) {
         let placementId = placementDic[APSSPPlacementKey.clientId.rawValue] ?? ""
         adfitMediationInterstitialAd = AdFitMeidationInterstitialAd(placementId: placementId)

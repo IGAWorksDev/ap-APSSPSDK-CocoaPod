@@ -12,7 +12,7 @@ import APSSPSDK
 
 final class AdFitMediationInterstitialVideoAd: NSObject {
     
-    var delegate: APSSPInterstitialVideoAdapterDelegate?
+    weak var delegate: APSSPInterstitialVideoAdapterDelegate?
     
     private let placementId: String
     

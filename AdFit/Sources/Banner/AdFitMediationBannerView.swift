@@ -19,7 +19,7 @@ final class AdFitMediationBannerView: UIView {
     
     private var bannerView : AdFitBannerAdView?
     
-    private var rootviewController: UIViewController?
+    private weak var rootviewController: UIViewController?
     
     private var bannerType: APSSPBannerSize
     

@@ -2,13 +2,17 @@ import UIKit
 import APSSPSDK
 
 public final class CSJVideoMixAdapter: APSSPVideoMixAdAdapterProtocol {
-    public var rootViewController: UIViewController?
-    public var videoMixDelegate: APSSPVideoMixAdAdapterDelegate?
+    public weak var rootViewController: UIViewController?
+    public weak var videoMixDelegate: APSSPVideoMixAdAdapterDelegate?
     public var videoMixAdType: APSSPVideoMixAdType = .RewardVideo
     private var placementDic: [String: String] = [:]
     private var interstitialVideoAdapter: CSJInterstitialVideoAdapter?
     private var interstitialAdapter: CSJInterstitialAdapter?
     private var rewardVideoAdapter: CSJRewardVideoAdapter?
+
+    deinit {
+        APLogger.debug("CSJVideoMixAdapter deinit")
+    }
 
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String: Any?]) {
         self.placementDic = placementDic

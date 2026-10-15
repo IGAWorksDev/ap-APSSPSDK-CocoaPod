@@ -32,7 +32,7 @@ final class AdFitMediationNativeAdView: UIView {
     
     private let placementId: String
     
-    private let rootViewController: UIViewController?
+    private weak var rootViewController: UIViewController?
     
     private var nativeAdLoader: AdFitNativeAdLoader?
     

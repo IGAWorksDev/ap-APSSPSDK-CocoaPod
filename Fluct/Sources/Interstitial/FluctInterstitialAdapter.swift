@@ -3,9 +3,13 @@ import APSSPSDK
 import FluctSDK
 
 public final class FluctInterstitialAdapter: APSSPInterstitialAdapterProtocol {
-    public var rootViewController: UIViewController?
-    public var delegate: APSSPInterstitialAdapterDelegate?
+    public weak var rootViewController: UIViewController?
+    public weak var delegate: APSSPInterstitialAdapterDelegate?
     private var mediationAd: FluctMediationInterstitialAd?
+
+    deinit {
+        APLogger.debug("FluctInterstitialAdapter deinit")
+    }
 
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String: Any?]) {
         let groupId = placementDic[APSSPPlacementKey.fluctGroupId.rawValue] ?? ""

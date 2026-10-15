@@ -12,7 +12,7 @@ import APSSPSDK
 
 final class AdFitMeidationInterstitialAd: NSObject {
     
-    var delegate: APSSPInterstitialAdapterDelegate?
+    weak var delegate: APSSPInterstitialAdapterDelegate?
     
     private let placementId: String
     

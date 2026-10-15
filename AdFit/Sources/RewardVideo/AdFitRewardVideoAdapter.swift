@@ -11,12 +11,16 @@ import APSSPSDK
 
 
 final public class AdFitRewardVideoAdapter: APSSPRewardVideoAdapterProtocol {
-    public var rootViewController: UIViewController?
+    public weak var rootViewController: UIViewController?
 
     private var adfitMediationRewardVideoAd: AdFitMediationRewardVideoAd?
     
-    public var delegate: APSSPRewardVideoAdapterDelegate?
+    public weak var delegate: APSSPRewardVideoAdapterDelegate?
     
+    deinit {
+        APLogger.debug("AdFitRewardVideoAdapter deinit")
+    }
+
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String : Any?]) {
         let placementId = placementDic[APSSPPlacementKey.clientId.rawValue] ?? ""
         adfitMediationRewardVideoAd = AdFitMediationRewardVideoAd(placementId: placementId, rootViewController: rootViewController)

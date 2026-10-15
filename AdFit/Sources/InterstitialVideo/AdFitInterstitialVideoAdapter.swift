@@ -14,10 +14,14 @@ final public class AdFitInterstitialVideoAdapter: APSSPInterstitialVideoAdapterP
    
     private var adfitMediationInterstitialVideoAd: AdFitMediationInterstitialVideoAd?
     
-    public var delegate: APSSPInterstitialVideoAdapterDelegate?
+    public weak var delegate: APSSPInterstitialVideoAdapterDelegate?
     
-    public var rootViewController: UIViewController?
+    public weak var rootViewController: UIViewController?
     
+    deinit {
+        APLogger.debug("AdFitInterstitialVideoAdapter deinit")
+    }
+
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String : Any?]) {
         let placementId = placementDic[APSSPPlacementKey.clientId.rawValue] ?? ""
         adfitMediationInterstitialVideoAd = AdFitMediationInterstitialVideoAd(placementId: placementId)

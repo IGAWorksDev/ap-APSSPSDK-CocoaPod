@@ -3,7 +3,7 @@ import APSSPSDK
 import FluctSDK
 
 final class FluctMediationRewardVideoAd: NSObject {
-    var delegate: APSSPRewardVideoAdapterDelegate?
+    weak var delegate: APSSPRewardVideoAdapterDelegate?
     private let groupId: String
     private let unitId: String
 

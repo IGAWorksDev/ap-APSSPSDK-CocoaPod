@@ -3,9 +3,13 @@ import APSSPSDK
 import BUAdSDK
 
 public final class CSJInterstitialVideoAdapter: APSSPInterstitialVideoAdapterProtocol {
-    public var delegate: APSSPInterstitialVideoAdapterDelegate?
-    public var rootViewController: UIViewController?
+    public weak var delegate: APSSPInterstitialVideoAdapterDelegate?
+    public weak var rootViewController: UIViewController?
     private var mediationAd: CSJMediationFullscreenAd?
+
+    deinit {
+        APLogger.debug("CSJInterstitialVideoAdapter deinit")
+    }
 
     public init(placementDic: [String: String], rootViewController: UIViewController?, info: [String: Any?]) {
         let placementId = placementDic[APSSPPlacementKey.csjCodeId.rawValue] ?? ""

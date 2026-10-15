@@ -11,7 +11,7 @@ public final class APSSPCSJNativeAdRenderer: NSObject, APSSPNativeRenderer {
 public final class CSJNativeAdapter: APSSPNativeAdapterProtocol {
     public var render: AnyObject?
     weak public var delegate: APSSPNativeViewAdapterDelegate?
-    public var rootViewController: UIViewController?
+    public weak var rootViewController: UIViewController?
     private var nativeAdView: CSJMediationNativeAdView
 
     public init(placementDic: [String: String], rootViewController: UIViewController?, render: AnyObject, info: [String: Any?]) {

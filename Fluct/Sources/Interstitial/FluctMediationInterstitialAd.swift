@@ -3,7 +3,7 @@ import APSSPSDK
 import FluctSDK
 
 final class FluctMediationInterstitialAd: NSObject {
-    var delegate: APSSPInterstitialAdapterDelegate?
+    weak var delegate: APSSPInterstitialAdapterDelegate?
     private var interstitialAd: FSSVideoInterstitial?
     private let groupId: String
     private let unitId: String
