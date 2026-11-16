@@ -1,13 +1,13 @@
 Pod::Spec.new do |s|
   s.name         = "APSSPMediationFyber"
-  s.version      = "8.4.7.4"
+  s.version      = "8.5.0.0"
   s.summary      = "APSSPSDK Mediation Fyber Adapter"
   s.homepage     = "https://github.com/IGAWorksDev/ap-APSSPSDK-CocoaPod"
   s.license      = { "type": "Apache License, Version 2.0", "file": "LICENSE" }
   s.author       = { "mick.kim" => "mick.kim@adpopcorn.com", "odin.song" => "odin.song@adpopcorn.com" }
 
   s.ios.deployment_target = "13.0"
-  s.source       = { :git => "https://github.com/IGAWorksDev/ap-APSSPSDK-CocoaPod.git", :tag => "3.4.4" }
+  s.source       = { :git => "https://github.com/IGAWorksDev/ap-APSSPSDK-CocoaPod.git", :tag => "3.4.5" }
 
   s.source_files = "Fyber/Sources/**/*.swift"
 
