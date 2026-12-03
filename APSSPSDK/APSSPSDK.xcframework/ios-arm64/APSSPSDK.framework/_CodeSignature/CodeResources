@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/APSSPSDK-Swift.h</key>
 		<data>
-		g37CZOfMo7Sv+mjYn5QQOclLnMY=
+		GElm/bvOrmzkprfmxVZx/ftSkJU=
 		</data>
 		<key>Headers/AdPopcornSSP_SDK.h</key>
 		<data>
@@ -14,23 +14,23 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ATFQfLWPNnSB8Bkpvai0uc+pb7Q=
+		SapDTEu6N1xJYtmmgfD+h0J8NeI=
 		</data>
 		<key>Modules/APSSPSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		gpapC0LvO3jRyRUz/cTNtCqEK7U=
+		+dqALA3k/L+ExCvyqK0JdQ/s1DY=
 		</data>
 		<key>Modules/APSSPSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		4CCiLRg0zdZCAwa4W9HL98wQ+D0=
+		WJ4ZaZ5mPS9IvSB8MIMWqwDdY50=
 		</data>
 		<key>Modules/APSSPSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		23R/6HaLLaW8xyHNfAt4yw0fIXg=
+		H9CsL+E9qVh+tynPYfiquXW96uI=
 		</data>
 		<key>Modules/APSSPSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		4CCiLRg0zdZCAwa4W9HL98wQ+D0=
+		WJ4ZaZ5mPS9IvSB8MIMWqwDdY50=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -95,7 +95,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/9VB5DlxkO19Zdfszxmx6ZKrMeh3xiCPblDMuogSHWw=
+			S5fgBZ3oi8/TKCFpHGM7DMkF5vCjNI3FL0igpJa8+Ss=
 			</data>
 		</dict>
 		<key>Headers/AdPopcornSSP_SDK.h</key>
@@ -109,28 +109,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HtC/0LiEjdcPg+7sSWqheUKktKPHG6F3ydV+szmJVJ0=
+			QT+ZYs8NHIy5/ZVTDgTQRiseaGjEDSL0LHUfad+2wtI=
 			</data>
 		</dict>
 		<key>Modules/APSSPSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mkc+ClW499TCAIwTjVgn52NLCPzSYMB8RPbS+0y4KKc=
+			rV3mj1NtLTrOPopK+aAX0THH2kE3BEmUT39OK9bq9pU=
 			</data>
 		</dict>
 		<key>Modules/APSSPSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hhm7KJhULDTRmDyl3e48gRRX5gF8zT8eiPEfkj3xXMQ=
+			y/rFSqRMTx69BMsR1uo0PjppAMkwdrpq+2g9KJQiS2Y=
 			</data>
 		</dict>
 		<key>Modules/APSSPSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mkc+ClW499TCAIwTjVgn52NLCPzSYMB8RPbS+0y4KKc=
+			rV3mj1NtLTrOPopK+aAX0THH2kE3BEmUT39OK9bq9pU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
